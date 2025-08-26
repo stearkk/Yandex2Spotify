@@ -9,15 +9,12 @@ async def main():
     print()
     print('for Yandex Music token click this link and copy your token from searchbar')
     print('https://www.icloud.com/shortcuts/a712ce8beb1744bdba51330ed42b2e43')
-    #YANDEX_TOKEN =      input('YANDEX-MUSIC TOKEN:    ')
-    YANDEX_TOKEN = 'y0__xCf1eOlBhje-AYgoKaA-xJ-7xeMPNN3N29-mobtkBo0F2cLMw'
+    YANDEX_TOKEN =      input('YANDEX-MUSIC TOKEN:    ')
     print()
     print('for get informatino about your spotify go to their website and press "create app"')
     print('https://developer.spotify.com/dashboard')
-    #SPOTIFY_CLIENT_ID = input('SPOTIFY CLIENT-ID:     ')
-    SPOTIFY_CLIENT_ID = 'ec2257c532514d2d90c340af7a4c504a'
-    #SPOTIFY_SECRET =    input('SPOTIFY CLIENT-SECRET: ')
-    SPOTIFY_SECRET = '7b38c57eaadc470887f58a9ace54210e'
+    SPOTIFY_CLIENT_ID = input('SPOTIFY CLIENT-ID:     ')
+    SPOTIFY_SECRET =    input('SPOTIFY CLIENT-SECRET: ')
     print('thank you 3>>')
     print('\n')
     
@@ -60,4 +57,5 @@ async def main():
     
     
 if __name__ == '__main__':
+
     asyncio.run(main())
